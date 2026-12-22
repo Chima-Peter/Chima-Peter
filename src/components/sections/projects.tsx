@@ -248,7 +248,7 @@ export default function Projects() {
         transition={{ duration: 0.45 }}
         className="mb-10 max-w-2xl sm:mb-14"
       >
-        <p className="section-label">Index 01</p>
+        <p className="section-label">Index 02</p>
         <h2 className="section-heading">Selected work</h2>
         <p className="prose-body">
           Production systems across AI tooling, commerce, and SaaS. Scroll the

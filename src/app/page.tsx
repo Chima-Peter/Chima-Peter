@@ -15,8 +15,8 @@ export default function Home() {
         <Hero />
         <div className="site-shell">
           <About />
-          <Projects />
           <Experience />
+          <Projects />
           <Stack />
           <Contact />
           <SiteFooter />

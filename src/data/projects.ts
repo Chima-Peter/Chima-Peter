@@ -58,6 +58,28 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    title: "ManomPay",
+    category: "Fintech",
+    blurb:
+      "NestJS fintech backend for invoicing, payments, expenses, and cash-flow.",
+    description:
+      "Built the NestJS backend for invoices, payments, expenses, and cash-flow - with Paystack and crypto checkout, background jobs, and automatic reminders.",
+    problem:
+      "SMEs and freelancers split invoices, payments, and expenses across tools, so cash flow was hard to see.",
+    tech: [
+      "NestJS",
+      "TypeScript",
+      "Prisma",
+      "PostgreSQL",
+      "Redis",
+      "Bull",
+      "Paystack",
+    ],
+    image: "/projects/manom.webp",
+    links: [{ label: "Visit website", href: "https://manomsolutions.com" }],
+    featured: true,
+  },
+  {
     title: "ADI Camping",
     category: "Enterprise SaaS",
     blurb:
@@ -79,28 +101,6 @@ export const projects: Project[] = [
     ],
     image: "/projects/adi-camping.webp",
     links: [{ label: "Visit website", href: "https://adicamping.com" }],
-    featured: true,
-  },
-  {
-    title: "ManomPay",
-    category: "Fintech",
-    blurb:
-      "NestJS fintech backend for invoicing, payments, expenses, and cash-flow.",
-    description:
-      "Built the NestJS backend for invoices, payments, expenses, and cash-flow - with Paystack and crypto checkout, background jobs, and automatic reminders.",
-    problem:
-      "SMEs and freelancers split invoices, payments, and expenses across tools, so cash flow was hard to see.",
-    tech: [
-      "NestJS",
-      "TypeScript",
-      "Prisma",
-      "PostgreSQL",
-      "Redis",
-      "Bull",
-      "Paystack",
-    ],
-    image: "/projects/manom.webp",
-    links: [{ label: "Visit website", href: "https://manomsolutions.com" }],
     featured: true,
   },
   {

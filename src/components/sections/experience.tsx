@@ -61,7 +61,7 @@ export default function Experience() {
         transition={{ duration: 0.45 }}
         className="max-w-2xl"
       >
-        <p className="section-label">Index 02</p>
+        <p className="section-label">Index 01</p>
         <h2 className="section-heading">Experience</h2>
         <p className="prose-body mb-4">
           Building production systems across fintech, enterprise SaaS, and
