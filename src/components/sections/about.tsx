@@ -12,12 +12,28 @@ type Exchange = {
   reaction?: string;
 };
 
+/** Whole years since I started building professionally (Aug 2022). */
+function yearsSince(year: number, monthIndex: number) {
+  const now = new Date();
+  let years = now.getFullYear() - year;
+  if (now.getMonth() < monthIndex) years -= 1;
+  return Math.max(years, 0);
+}
+
+const YEARS_EXPERIENCE = yearsSince(2022, 7);
+
 const exchanges: Exchange[] = [
   {
     question: "So, who are you?",
     answer:
       "I'm a **Software Engineer** who enjoys turning complex ideas into software that actually works. I spend most of my time building backend systems, fintech products, developer tools, and AI-powered applications.",
     reaction: "👋",
+  },
+  {
+    question: "How long have you been doing this?",
+    answer: `About **${YEARS_EXPERIENCE}+ years** of building software professionally, since August 2022. It started with freelance client work, then moved through fintech at Manom and an IT internship with the Edo State ICT Agency, and now backend engineering at easyspecs.ai.`,
+    link: { label: "See the full timeline", href: "#experience" },
+    reaction: "⏳",
   },
   {
     question: "What do you work with?",
