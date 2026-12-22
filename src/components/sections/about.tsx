@@ -12,15 +12,18 @@ type Exchange = {
   reaction?: string;
 };
 
-/** Whole years since I started building professionally (Aug 2022). */
-function yearsSince(year: number, monthIndex: number) {
+/** When I started building software professionally: August 2023. */
+const START_YEAR = 2023;
+const START_MONTH = 7; // 0-indexed (August)
+
+function yearsSinceStart() {
   const now = new Date();
-  let years = now.getFullYear() - year;
-  if (now.getMonth() < monthIndex) years -= 1;
-  return Math.max(years, 0);
+  let years = now.getFullYear() - START_YEAR;
+  if (now.getMonth() < START_MONTH) years -= 1;
+  return Math.max(years, 1);
 }
 
-const YEARS_EXPERIENCE = yearsSince(2022, 7);
+const YEARS_EXPERIENCE = yearsSinceStart();
 
 const exchanges: Exchange[] = [
   {
@@ -31,7 +34,7 @@ const exchanges: Exchange[] = [
   },
   {
     question: "How long have you been doing this?",
-    answer: `About **${YEARS_EXPERIENCE}+ years** of building software professionally, since August 2022. It started with freelance client work, then moved through fintech at Manom and an IT internship with the Edo State ICT Agency, and now backend engineering at easyspecs.ai.`,
+    answer: `About **${YEARS_EXPERIENCE}+ years** of building software professionally, since August ${START_YEAR}. It started with freelance client work, then moved through fintech at Manom and an IT internship with the Edo State ICT Agency, and now backend engineering at easyspecs.ai.`,
     link: { label: "See the full timeline", href: "#experience" },
     reaction: "⏳",
   },

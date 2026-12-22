@@ -34,7 +34,7 @@ const roles: Role[] = [
   {
     company: "Freelance",
     title: "Backend Engineer",
-    period: "Aug 2022 - Present",
+    period: "Aug 2023 - Present",
     location: "Remote",
   },
 ];
