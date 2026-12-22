@@ -10,7 +10,7 @@
 
 Backend engineer with experience architecting production-grade systems, distributed services, and AI-powered applications across fintech, SaaS, and developer tooling.
 
-I work most at the intersection of reliability and product impact: clear APIs, durable pipelines, and infrastructure you can operate without guesswork. Recent focus spans developer tooling (**EasySpecs**), camping SaaS (**ADI Camping**), fintech (**ManomPay**), and commerce (**Dukka**).
+I work most at the intersection of reliability and product impact: clear APIs, durable pipelines, and infrastructure you can operate without guesswork. Recent focus spans developer tooling (**EasySpecs**), fintech (**ManomPay**), camping SaaS (**ADI Camping**), and AI-powered learning (**StudyBuddy**).
 
 ---
 
@@ -29,6 +29,17 @@ I work most at the intersection of reliability and product impact: clear APIs, d
 
 ---
 
+## Experience
+
+| Period | Role | Location |
+|---|---|---|
+| Oct 2025 - Present | **Backend Engineer**, easyspecs.ai | Spain (Remote) |
+| Jul 2024 - Sep 2025 | **Backend Engineer**, Manom | Lagos (Remote) |
+| Aug 2024 - Jan 2025 | **System Administrator (Internship)**, Edo State Information and Communication Technology Agency | Benin City (On-site) |
+| Aug 2023 - Present | **Backend Engineer**, Freelance | Remote |
+
+---
+
 ## Selected Work
 
 ### [EasySpecs.ai](https://easyspecs.ai) - [Extension](https://open-vsx.org/extension/easyspecs/easyspecs-ai) - [CLI](https://www.npmjs.com/package/@gluecharm-lab/easyspecs-cli)
@@ -38,16 +49,6 @@ I work most at the intersection of reliability and product impact: clear APIs, d
 **Solution:** Built a web app, CLI, and IDE extension that keep specs beside the code - with AI help to draft and update them, Jira sync, and cloud sharing across the team.
 
 `Vue 3` `TypeScript` `Vite` `Pinia` `Node.js` `FastAPI` `Neo4j` `PostgreSQL` `Supabase` `Pulumi` `AWS`
-
----
-
-### [ADI Camping](https://adicamping.com)
-
-**Problem:** Campground operators juggled bookings by hand across properties, which led to double bookings, missed payments, and gaps with guests.
-
-**Solution:** Built one platform for campground staff and guests: bookings, payments, messaging, maps, and compliance - plus a WordPress plugin so marketing sites can take reservations.
-
-`Vue 3` `Tailwind` `Supabase` `Stripe` `Twilio` `Gemini` `Vertex AI` `Pulumi` `WordPress`
 
 ---
 
@@ -61,13 +62,23 @@ I work most at the intersection of reliability and product impact: clear APIs, d
 
 ---
 
-### Dukka - [Backend](https://github.com/Chima-Peter/Dukka) · [Storefront](https://github.com/Chima-Peter/dukka_store)
+### [ADI Camping](https://adicamping.com)
 
-**Problem:** Selling across African markets needs local catalogs, currency pricing, and reliable checkout - not a one-size-fits-all store.
+**Problem:** Campground operators juggled bookings by hand across properties, which led to double bookings, missed payments, and gaps with guests.
 
-**Solution:** Built an API and storefront for multi-market shopping: local catalogs and prices, cart and checkout, payments, and order fulfillment for customers and staff.
+**Solution:** Built one platform for campground staff and guests: bookings, payments, messaging, maps, and compliance - plus a WordPress plugin so marketing sites can take reservations.
 
-`NestJS` `Prisma` `PostgreSQL` `BullMQ` `Redis` `Paystack` `Next.js` `RTK Query` `Tailwind` `Framer Motion`
+`Vue 3` `Tailwind` `Supabase` `Stripe` `Twilio` `Gemini` `Vertex AI` `Pulumi` `WordPress`
+
+---
+
+### [Tales of Logistics](https://talesoflogistics.com)
+
+**Problem:** Needed a public place to publish podcasts, videos, and articles with basic moderation and contact forms.
+
+**Solution:** Built the public site for the podcast and learning brand - episodes, videos, short reads, and contact forms - with moderated publishing and no separate admin backend.
+
+`Next.js` `React` `TypeScript` `PostgreSQL` `Nodemailer` `Cloudinary` `Tailwind` `Framer Motion`
 
 ---
 
@@ -88,26 +99,6 @@ I work most at the intersection of reliability and product impact: clear APIs, d
 **Solution:** Built the shared backend for GlueCharm and EasySpecs: teams, workspaces, specs, Jira sync, and AI that routes across multiple providers. API-only - no public UI.
 
 `FastAPI` `PostgreSQL` `Neo4j` `Redis` `Celery` `Supabase` `LangChain` `AWS` `Pulumi`
-
----
-
-### [Tales of Logistics](https://talesoflogistics.com)
-
-**Problem:** Needed a public place to publish podcasts, videos, and articles with basic moderation and contact forms.
-
-**Solution:** Built the public site for the podcast and learning brand - episodes, videos, short reads, and contact forms - with moderated publishing and no separate admin backend.
-
-`Next.js` `React` `TypeScript` `PostgreSQL` `Nodemailer` `Cloudinary` `Tailwind` `Framer Motion`
-
----
-
-### Funding vs OI Divergence Screener - [Context Protocol](https://ctxprotocol.com)
-
-**Problem:** Spotting funding and open-interest setups across exchanges by hand is slow and easy to miss.
-
-**Solution:** Built a tool that watches funding and open interest across major exchanges, ranks opportunities, and explains the signal so traders or AI agents can use it. API-only.
-
-`TypeScript` `Node.js` `Redis` `MCP Protocol`
 
 ---
 
