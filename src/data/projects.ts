@@ -126,6 +126,39 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    title: "StudyBuddy",
+    category: "EdTech",
+    blurb:
+      "Upload course materials, hybrid search, grounded RAG tutoring, and auto-generated study cards.",
+    description:
+      "Built a study app where students upload their notes, chat with a tutor grounded in those notes, and get study cards and practice quizzes generated for them.",
+    problem:
+      "Students bounce between notes, tutoring, and quizzes that aren’t tied to their own course materials.",
+    tech: [
+      "Python",
+      "FastAPI",
+      "Supabase",
+      "Redis",
+      "RabbitMQ",
+      "Elasticsearch",
+      "LangGraph",
+      "Gemini",
+      "Docker",
+    ],
+    image: "/projects/studybuddy.webp",
+    links: [
+      {
+        label: "View API repo",
+        href: "https://github.com/Chima-Peter/study_buddy",
+      },
+      {
+        label: "View app repo",
+        href: "https://github.com/Chima-Peter/study_buddy_app",
+      },
+    ],
+    featured: true,
+  },
+  {
     title: "System Manager API",
     category: "Enterprise SaaS",
     blurb:
