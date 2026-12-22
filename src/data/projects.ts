@@ -104,26 +104,6 @@ export const projects: Project[] = [
     featured: true,
   },
   {
-    title: "System Manager API",
-    category: "Enterprise SaaS",
-    blurb:
-      "Shared backend for GlueCharm and EasySpecs - orgs, workspaces, specs, and AI orchestration.",
-    description:
-      "Built the shared backend for GlueCharm and EasySpecs: teams, workspaces, specs, Jira sync, and AI that routes across multiple providers. API-only - no public UI.",
-    problem:
-      "GlueCharm and EasySpecs needed one backend for teams, workspaces, specs, access control, and AI.",
-    tech: [
-      "FastAPI",
-      "PostgreSQL",
-      "Neo4j",
-      "Redis",
-      "Celery",
-      "AWS",
-      "LangChain",
-    ],
-    featured: true,
-  },
-  {
     title: "Tales of Logistics",
     category: "Content",
     blurb:
@@ -143,6 +123,26 @@ export const projects: Project[] = [
     ],
     image: "/projects/tales-of-logistics.webp",
     links: [{ label: "Visit website", href: "https://talesoflogistics.com" }],
+    featured: true,
+  },
+  {
+    title: "System Manager API",
+    category: "Enterprise SaaS",
+    blurb:
+      "Shared backend for GlueCharm and EasySpecs - orgs, workspaces, specs, and AI orchestration.",
+    description:
+      "Built the shared backend for GlueCharm and EasySpecs: teams, workspaces, specs, Jira sync, and AI that routes across multiple providers. API-only - no public UI.",
+    problem:
+      "GlueCharm and EasySpecs needed one backend for teams, workspaces, specs, access control, and AI.",
+    tech: [
+      "FastAPI",
+      "PostgreSQL",
+      "Neo4j",
+      "Redis",
+      "Celery",
+      "AWS",
+      "LangChain",
+    ],
     featured: true,
   },
 ];

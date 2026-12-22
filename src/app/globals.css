@@ -124,3 +124,61 @@
 .dark .noise {
   opacity: 0.045;
 }
+
+/* Sci-fi project catalogue */
+.hud-grid {
+  background-image:
+    linear-gradient(rgb(var(--accent) / 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(var(--accent) / 0.07) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.hud-scanlines::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    rgb(0 0 0 / 0.14) 0,
+    rgb(0 0 0 / 0.14) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+  mix-blend-mode: multiply;
+}
+
+.hud-scanlines::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  top: 0;
+  z-index: 3;
+  height: 28%;
+  pointer-events: none;
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    rgb(var(--accent) / 0.28),
+    transparent
+  );
+  transform: translateY(-120%);
+  animation: hud-scan 5s linear infinite;
+}
+
+@keyframes hud-scan {
+  to {
+    transform: translateY(460%);
+  }
+}
+
+@keyframes hud-blink {
+  50% {
+    opacity: 0.2;
+  }
+}
+
+.hud-blink {
+  animation: hud-blink 1.4s steps(2, start) infinite;
+}
