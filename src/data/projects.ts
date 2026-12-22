@@ -104,73 +104,6 @@ export const projects: Project[] = [
     featured: true,
   },
   {
-    title: "Dukka",
-    category: "Commerce",
-    blurb:
-      "Cross-country ecommerce for African markets - market-specific catalogs, local-currency pricing, Paystack checkout, and fulfillment.",
-    description:
-      "Built an API and storefront for multi-market shopping: local catalogs and prices, cart and checkout, payments, and order fulfillment for customers and staff.",
-    problem:
-      "Selling across African markets needs local catalogs, currency pricing, and reliable checkout - not a one-size-fits-all store.",
-    tech: [
-      "NestJS",
-      "Prisma",
-      "PostgreSQL",
-      "BullMQ",
-      "Redis",
-      "Paystack",
-      "Next.js",
-      "React",
-      "RTK Query",
-      "Tailwind CSS",
-      "Framer Motion",
-    ],
-    image: "/projects/dukka.webp",
-    span: "wide",
-    links: [
-      { label: "View API repo", href: "https://github.com/Chima-Peter/Dukka" },
-      {
-        label: "View storefront repo",
-        href: "https://github.com/Chima-Peter/dukka_store",
-      },
-    ],
-    featured: true,
-  },
-  {
-    title: "StudyBuddy",
-    category: "EdTech",
-    blurb:
-      "Upload course materials, hybrid search, grounded RAG tutoring, and auto-generated study cards.",
-    description:
-      "Built a study app where students upload their notes, chat with a tutor grounded in those notes, and get study cards and practice quizzes generated for them.",
-    problem:
-      "Students bounce between notes, tutoring, and quizzes that aren’t tied to their own course materials.",
-    tech: [
-      "Python",
-      "FastAPI",
-      "Supabase",
-      "Redis",
-      "RabbitMQ",
-      "Elasticsearch",
-      "LangGraph",
-      "Gemini",
-      "Docker",
-    ],
-    image: "/projects/studybuddy.webp",
-    span: "tall",
-    links: [
-      {
-        label: "View API repo",
-        href: "https://github.com/Chima-Peter/study_buddy",
-      },
-      {
-        label: "View app repo",
-        href: "https://github.com/Chima-Peter/study_buddy_app",
-      },
-    ],
-    featured: true,
-  },
-  {
     title: "System Manager API",
     category: "Enterprise SaaS",
     blurb:
@@ -211,19 +144,6 @@ export const projects: Project[] = [
     image: "/projects/tales-of-logistics.webp",
     links: [{ label: "Visit website", href: "https://talesoflogistics.com" }],
     featured: true,
-  },
-  {
-    title: "Funding vs OI Divergence Screener",
-    category: "Financial Systems",
-    blurb:
-      "MCP server ranking funding-rate and open-interest signals across Binance, Bybit, and OKX.",
-    description:
-      "Built a tool that watches funding and open interest across major exchanges, ranks opportunities, and explains the signal so traders or AI agents can use it. API-only.",
-    problem:
-      "Spotting funding and open-interest setups across exchanges by hand is slow and easy to miss.",
-    tech: ["TypeScript", "Node.js", "Redis", "MCP Protocol"],
-    links: [{ label: "Visit marketplace", href: "https://ctxprotocol.com" }],
-    featured: false,
   },
 ];
 

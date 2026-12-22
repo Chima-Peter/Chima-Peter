@@ -33,6 +33,16 @@ const stack: StackCategory[] = [
     items: ["AWS", "Docker", "Docker Swarm", "GitHub Actions", "GitLab CI/CD", "Pulumi"],
   },
   {
+    name: "Systems & IT",
+    items: [
+      "Linux Administration",
+      "Server Administration",
+      "Systems Management",
+      "Active Directory",
+      "Microsoft 365",
+    ],
+  },
+  {
     name: "Testing & Quality",
     items: ["Pytest", "Jest", "Vitest", "Playwright", "OpenAPI/Swagger"],
   },
