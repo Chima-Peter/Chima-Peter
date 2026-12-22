@@ -18,50 +18,24 @@ const roles: Role[] = [
     title: "Backend Engineer",
     period: "Oct 2025 - Present",
     location: "Spain (Remote)",
-    description: [
-      "Co-built the **EasySpecs headless CLI** (TypeScript, Node.js, Commander.js), surpassing **5,000 installs**, with a Factory → Pipeline → Workstation architecture orchestrating AI agent workflows across six pipelines, supporting up to **64 concurrent agents** through adaptive duration-based scaling.",
-      "Engineered **isolated Git worktree execution** with JSON snapshot persistence, interruption recovery, and automated stale-worktree cleanup, reducing redundant executions and saving up to **30% in rerun compute costs**.",
-      "Architected an **event-driven AI content generation platform** integrating FastAPI, PostgreSQL, and Neo4j, implementing a CDC-driven transactional outbox with Kafka to ensure reliable event propagation and consistency across relational and graph databases.",
-      "Implemented schema-validated **JSON Patch (RFC 6902)** for incremental LLM-powered document editing, **reducing token consumption by 60%**, and built bidirectional REST API cloud synchronization with batch uploads/downloads, authentication, and context caching.",
-      "Provisioned **AWS infrastructure** (ECS/Fargate, Lambda, S3) using Pulumi and implemented **GitLab CI/CD pipelines** for reproducible deployments across development, staging, and production.",
-    ],
   },
   {
     company: "Manom",
     title: "Backend Engineer",
     period: "Jul 2024 - Sep 2025",
     location: "Lagos (Remote)",
-    description: [
-      "Engineered a modular **NestJS/TypeScript fintech platform** enabling multi-currency wallet management, organization-wide payroll, and invoicing for freelancers and SMEs, alongside accounting, subscriptions, CRM, and analytics.",
-      "Integrated **Paystack, NOWPayments, and Finecore** to expand payment capabilities across fiat and cryptocurrency transactions, virtual accounts, bank transfers, foreign exchange, wallet operations, and identity verification.",
-      "Automated end-to-end **invoice processing**, enabling partial payments, fiat/crypto checkout, on-demand PDF generation, Supabase cloud storage, scheduled invoice delivery, and automated overdue reminders.",
-      "Developed a **Gemini-powered financial assistant** using LangGraph and FastAPI, automating six business workflows, including invoice generation, onboarding, subscription management, FAQs, and financial-data retrieval, with persistent MongoDB chat history.",
-      "Delivered **production-ready infrastructure on Azure VPS**, enabling real-time customer-group-based SSE notifications and automated deployments through Docker Swarm and GitHub Actions, with Nginx, automated TLS, structured logging, health checks, rolling deployments, and rollback protection.",
-    ],
   },
   {
     company: "Edo State Information and Communication Technology Agency",
     title: "System Administrator (Internship)",
     period: "Aug 2024 - Jan 2025",
     location: "Benin City (On-site)",
-    description: [
-      "Supported **enterprise IT operations** through **Microsoft 365** and **Active Directory** administration.",
-      "Assisted with **user account provisioning**, **access control**, permission assignment, and authorization management for government staff.",
-      "Configured **network connectivity** and integrated new and existing workstations into the organization's network.",
-      "Set up, deployed, and maintained **end-user devices**, ensuring proper system configuration and network access.",
-      "Supported day-to-day **IT infrastructure operations**, **identity management**, and end-user computing services.",
-    ],
   },
   {
     company: "Freelance",
-    title: "Freelancer",
+    title: "Backend Engineer",
     period: "Aug 2022 - Present",
     location: "Remote",
-    description: [
-      "Developed an **AI-powered study platform** combining document ingestion, hybrid search, and personalized RAG tutoring with long-term memory. Automated generation of chapter summaries, study notes, mnemonics, and quizzes, alongside timed practice exams and real-time WebSocket/SSE interactions.",
-      "Built a **podcast-driven logistics media platform** consolidating episodes, video interviews, documentaries, and articles into a unified content experience. Delivered paginated APIs, editorial moderation, guest applications, multi-platform podcast distribution, and SEO-driven content discovery.",
-      "Engineered a **multi-market e-commerce platform** integrating catalogue management, checkout, order processing, Paystack payments and refunds, multi-warehouse inventory, fulfillment, shipment tracking, promotions, and loyalty programs. Implemented scoped RBAC and real-time notifications to support customer and staff operations.",
-    ],
   },
 ];
 
@@ -114,7 +88,7 @@ export default function Experience() {
           >
             <span
               aria-hidden
-              className="absolute -left-[2.05rem] top-1.5 h-2.5 w-2.5 rounded-full border-2 border-accent bg-canvas sm:-left-[2.55rem]"
+              className="absolute left-[calc(-2rem-0.5px)] top-1.5 h-3 w-3 -translate-x-1/2 rounded-full border-2 border-accent bg-background sm:left-[calc(-2.5rem-0.5px)]"
             />
             <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-muted">
               {role.period} &middot; {role.location}
